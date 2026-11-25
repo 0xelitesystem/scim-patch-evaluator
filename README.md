@@ -109,7 +109,7 @@ RFC 7643 and RFC 7644 carry this notice: "Copyright (c) 2015 IETF Trust and the 
 
 ## Related
 
-- https://github.com/0xelitesystem/json-path-tester
+- https://github.com/0xelitesystem/jsonpath-live-matcher
 - https://github.com/0xelitesystem/oauth-and-sso-basics-reference
 - https://github.com/0xelitesystem/http-message-signature-base-builder
 
